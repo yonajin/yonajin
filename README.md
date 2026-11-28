@@ -23,11 +23,11 @@ I enjoy exploring different technologies, developing practical
 applications, and understanding how software can be made
 more reliable, secure, and user-friendly.
 
-- 🎓 BS Computer Science Student (2023–2027)
-- 💻 Interested in Software Engineering and Quality Assurance
-- 🔐 Exploring Cybersecurity and Cloud Technologies
-- 🌱 Continuously learning and improving my technical skills
-- 🚀 Open to internship opportunities and collaborations
+- BS Computer Science Student (2023–2027)
+- Interested in Software Engineering and Quality Assurance
+- Exploring Cybersecurity and Cloud Technologies
+- Continuously learning and improving my technical skills
+- Open to internship opportunities and collaborations
 
 ---
 
